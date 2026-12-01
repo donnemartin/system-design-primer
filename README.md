@@ -215,6 +215,8 @@ Start broad and go deeper in a few areas.  It helps to know a little about vario
 | Work through [Object-oriented design interview questions with solutions](#object-oriented-design-interview-questions-with-solutions) | Some | Many | Most |
 | Review [Additional system design interview questions](#additional-system-design-interview-questions) | Some | Many | Most |
 
+* [Folioroute](https://folioroute.com/best-system-design-books/) - Which system design books to read, in what order: a comparison by prerequisites and overlap.
+
 ## How to approach a system design interview question
 
 > How to tackle a system design interview question.
