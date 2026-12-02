@@ -266,6 +266,8 @@ An **Object Store** such as Amazon S3 can comfortably handle the constraint of 1
 
 To address the 40 *average* read requests per second (higher at peak), traffic for popular content should be handled by the **Memory Cache** instead of the database.  The **Memory Cache** is also useful for handling the unevenly distributed traffic and traffic spikes.  The **SQL Read Replicas** should be able to handle the cache misses, as long as the replicas are not bogged down with replicating writes.
 
+The diagrams show the **Memory Cache** on the read path only: the cache is filled when a read misses it (cache-aside), and writes go to the **SQL Write Master-Slave** and the **Object Store**.  Since most writes are new pastes that are not in the cache yet, only an edit of an existing paste needs to update or invalidate its cached copy.
+
 4 *average* paste writes per second (with higher at peak) should be do-able for a single **SQL Write Master-Slave**.  Otherwise, we'll need to employ additional SQL scaling patterns:
 
 * [Federation](https://github.com/donnemartin/system-design-primer#federation)
