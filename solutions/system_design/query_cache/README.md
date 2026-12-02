@@ -39,11 +39,12 @@ Without an interviewer to address clarifying questions, we'll define some use ca
 
 * Cache stores ordered list of key: query, value: results
     * `query` - 50 bytes
-    * `title` - 20 bytes
-    * `snippet` - 200 bytes
-    * Total: 270 bytes
-* 2.7 TB of cache data per month if all 10 billion queries are unique and all are stored
-    * 270 bytes per search * 10 billion searches per month
+    * `title` - 20 bytes per result
+    * `snippet` - 200 bytes per result
+    * Assume each cached query stores its top 10 results
+    * Total: 50 + 10 * (20 + 200) = 2,250 bytes
+* 22.5 TB of cache data per month if all 10 billion queries are unique and all are stored
+    * 2,250 bytes per search * 10 billion searches per month
     * Assumptions state limited memory, need to determine how to expire contents
 * 4,000 requests per second
 
@@ -66,7 +67,7 @@ Handy conversion guide:
 
 ### Use case: User sends a request resulting in a cache hit
 
-Popular queries can be served from a **Memory Cache** such as Redis or Memcached to reduce read latency and to avoid overloading the **Reverse Index Service** and **Document Service**.  Reading 1 MB sequentially from memory takes about 250 microseconds, while reading from SSD takes 4x and from disk takes 80x longer.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
+Popular queries can be served from a **Memory Cache** such as Redis or Memcached to reduce read latency and to avoid overloading the **Reverse Index Service** and **Document Service**.  Reading 1 MB sequentially from memory takes about 250 microseconds, while reading from SSD takes 4x and from disk takes 120x longer.<sup><a href=https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know>1</a></sup>
 
 Since the cache has limited capacity, we'll use a least recently used (LRU) approach to expire older entries.
 
