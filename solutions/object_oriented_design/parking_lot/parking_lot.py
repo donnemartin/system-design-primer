@@ -54,6 +54,7 @@ class Bus(Vehicle):
         super(Bus, self).__init__(VehicleSize.LARGE, license_plate, spot_size=5)
 
     def can_fit_in_spot(self, spot):
+        """Check one spot. A bus needs spot_size (5) consecutive spots that pass this check."""
         return spot.size == VehicleSize.LARGE
 
 
