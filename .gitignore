@@ -62,3 +62,7 @@ scratch/
 
 # IPython Notebook templates
 template.ipynb
+
+# MkDocs / Read the Docs local environment and build output
+.venv/
+site/
