@@ -1,0 +1,81 @@
+site_name: The System Design Primer
+site_description: Learn how to design large-scale systems. Prep for the system design interview.
+repo_url: https://github.com/IL1RO3/system-design-primer-readthedocs
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: readthedocs
+  highlightjs: true
+  hljs_languages:
+    - bash
+    - json
+    - python
+    - sql
+    - yaml
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - fenced_code
+  - footnotes
+  - sane_lists
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Interview preparation:
+      - Study guide: interview-prep/study-guide.md
+      - How to approach a system design interview question: interview-prep/how-to-approach.md
+  - System design topics:
+      - Start here: topics/start-here.md
+      - Performance vs scalability: topics/performance-vs-scalability.md
+      - Latency vs throughput: topics/latency-vs-throughput.md
+      - Availability vs consistency: topics/availability-vs-consistency.md
+      - Consistency patterns: topics/consistency-patterns.md
+      - Availability patterns: topics/availability-patterns.md
+      - Domain name system: topics/dns.md
+      - Content delivery network: topics/cdn.md
+      - Load balancer: topics/load-balancer.md
+      - Reverse proxy (web server): topics/reverse-proxy.md
+      - Application layer: topics/application-layer.md
+      - Database: topics/databases.md
+      - Cache: topics/caching.md
+      - Asynchronism: topics/asynchronism.md
+      - Communication: topics/communication.md
+      - Security: topics/security.md
+  - System design interview questions with solutions:
+      - Overview: system-design-solutions/index.md
+      - Design Pastebin.com (or Bit.ly): system-design-solutions/pastebin.md
+      - Design the Twitter timeline and search: system-design-solutions/twitter.md
+      - Design a web crawler: system-design-solutions/web-crawler.md
+      - Design Mint.com: system-design-solutions/mint.md
+      - Design the data structures for a social network: system-design-solutions/social-graph.md
+      - Design a key-value store for a search engine: system-design-solutions/query-cache.md
+      - Design Amazon's sales ranking by category feature: system-design-solutions/sales-rank.md
+      - Design a system that scales to millions of users on AWS: system-design-solutions/scaling-aws.md
+  - Object-oriented design interview questions with solutions:
+      - Overview: object-oriented-design/index.md
+      - Design a hash map: object-oriented-design/hash-map.md
+      - Design an LRU cache: object-oriented-design/lru-cache.md
+      - Design a call center: object-oriented-design/call-center.md
+      - Design a deck of cards: object-oriented-design/deck-of-cards.md
+      - Design a parking lot: object-oriented-design/parking-lot.md
+      - Design an online chat: object-oriented-design/online-chat.md
+  - Appendix:
+      - Powers of two & latency numbers: appendix/index.md
+      - Additional system design interview questions: appendix/additional-questions.md
+      - Real world architectures: appendix/real-world-architectures.md
+      - Company architectures: appendix/company-architectures.md
+      - Company engineering blogs: appendix/company-engineering-blogs.md
+  - Project info:
+      - Under development: appendix/under-development.md
+      - Contributing: contributing.md
+      - Translations: translations.md
+      - Credits: appendix/credits.md
+      - Contact info: appendix/contact-info.md
+      - License: appendix/license.md
