@@ -640,7 +640,7 @@ DNS 是階層式的架構，一部分的 DNS 伺服器位於頂層，當查詢�
 
 ### 第四層負載平衡
 
-第四層的負載平衡器會監看 [傳輸層](#傳輸層) 的資訊來決定如何分發請求。一般來說，這包含了來源、目標 IP 位置，以及在 header 中的 port，但不包含資料本身的內容。第四層的負載平衡器會透過 [網路地址轉換(NAT)](https://www.nginx.com/resources/glossary/layer-4-load-balancing/) 來向上游的伺服器轉發資料。
+第四層的負載平衡器會監看 [傳輸層](#傳輸層) 的資訊來決定如何分發請求。一般來說，這包含了來源、目標 IP 位置，以及在 header 中的 port，但不包含資料本身的內容。第四層的負載平衡器會透過 [網路地址轉換(NAT)](https://www.f5.com/glossary/load-balancer) 來向上游的伺服器轉發資料。
 
 ### 第七層負載平衡
 
@@ -667,12 +667,12 @@ DNS 是階層式的架構，一部分的 DNS 伺服器位於頂層，當查詢�
 
 ### 來源及延伸閱讀
 
-* [NGINX 架構](https://www.nginx.com/blog/inside-nginx-how-we-designed-for-performance-scale/)
+* [NGINX 架構](https://blog.nginx.org/blog/inside-nginx-how-we-designed-for-performance-scale)
 * [HAProxy 架構指南](http://www.haproxy.org/download/1.2/doc/architecture.txt)
 * [可擴展性](https://web.archive.org/web/20220530193911/https://www.lecloud.net/post/7295452622/scalability-for-dummies-part-1-clones)
 * [維基百科](https://en.wikipedia.org/wiki/Load_balancing_(computing))
-* [第四層負載平衡](https://www.nginx.com/resources/glossary/layer-4-load-balancing/)
-* [第七層負載平衡](https://www.nginx.com/resources/glossary/layer-7-load-balancing/)
+* [第四層負載平衡](https://www.f5.com/glossary/load-balancer)
+* [第七層負載平衡](https://www.f5.com/glossary/load-balancer)
 * [ELB 監聽器設定](http://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-listener-config.html)
 
 ## 反向代理(網頁伺服器)
@@ -713,8 +713,8 @@ DNS 是階層式的架構，一部分的 DNS 伺服器位於頂層，當查詢�
 
 ### 來源與延伸閱讀
 
-* [反向代理伺服器與負載平衡](https://www.nginx.com/resources/glossary/reverse-proxy-vs-load-balancer/)
-* [NGINX 架構](https://www.nginx.com/blog/inside-nginx-how-we-designed-for-performance-scale/)
+* [反向代理伺服器與負載平衡](https://www.f5.com/glossary/reverse-proxy)
+* [NGINX 架構](https://blog.nginx.org/blog/inside-nginx-how-we-designed-for-performance-scale)
 * [HAProxy 架構指南](http://www.haproxy.org/download/1.2/doc/architecture.txt)
 * [維基百科](https://en.wikipedia.org/wiki/Reverse_proxy)
 

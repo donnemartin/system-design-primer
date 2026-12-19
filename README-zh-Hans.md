@@ -644,7 +644,7 @@ CDN 拉取是当第一个用户请求该资源时，从服务器上拉取资源�
 
 ### 四层负载均衡
 
-四层负载均衡根据监看[传输层](#通讯)的信息来决定如何分发请求。通常，这会涉及来源，目标 IP 地址和请求头中的端口，但不包括数据包（报文）内容。四层负载均衡执行[网络地址转换（NAT）](https://www.nginx.com/resources/glossary/layer-4-load-balancing/)来向上游服务器转发网络数据包。
+四层负载均衡根据监看[传输层](#通讯)的信息来决定如何分发请求。通常，这会涉及来源，目标 IP 地址和请求头中的端口，但不包括数据包（报文）内容。四层负载均衡执行[网络地址转换（NAT）](https://www.f5.com/glossary/load-balancer)来向上游服务器转发网络数据包。
 
 ### 七层负载均衡器
 
@@ -671,12 +671,12 @@ CDN 拉取是当第一个用户请求该资源时，从服务器上拉取资源�
 
 ### 来源及延伸阅读
 
-* [NGINX 架构](https://www.nginx.com/blog/inside-nginx-how-we-designed-for-performance-scale/)
+* [NGINX 架构](https://blog.nginx.org/blog/inside-nginx-how-we-designed-for-performance-scale)
 * [HAProxy 架构指南](http://www.haproxy.org/download/1.2/doc/architecture.txt)
 * [可扩展性](https://web.archive.org/web/20220530193911/https://www.lecloud.net/post/7295452622/scalability-for-dummies-part-1-clones)
 * [Wikipedia](https://en.wikipedia.org/wiki/Load_balancing_(computing))
-* [四层负载平衡](https://www.nginx.com/resources/glossary/layer-4-load-balancing/)
-* [七层负载平衡](https://www.nginx.com/resources/glossary/layer-7-load-balancing/)
+* [四层负载平衡](https://www.f5.com/glossary/load-balancer)
+* [七层负载平衡](https://www.f5.com/glossary/load-balancer)
 * [ELB 监听器配置](http://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-listener-config.html)
 
 ## 反向代理（web 服务器）
@@ -718,8 +718,8 @@ CDN 拉取是当第一个用户请求该资源时，从服务器上拉取资源�
 ### 来源及延伸阅读
 
 
-- [反向代理与负载均衡](https://www.nginx.com/resources/glossary/reverse-proxy-vs-load-balancer/)
-- [NGINX 架构](https://www.nginx.com/blog/inside-nginx-how-we-designed-for-performance-scale/)
+- [反向代理与负载均衡](https://www.f5.com/glossary/reverse-proxy)
+- [NGINX 架构](https://blog.nginx.org/blog/inside-nginx-how-we-designed-for-performance-scale)
 - [HAProxy 架构指南](http://www.haproxy.org/download/1.2/doc/architecture.txt)
 - [Wikipedia](https://en.wikipedia.org/wiki/Reverse_proxy)
 
@@ -1358,7 +1358,7 @@ HTTP 是依赖于较低级协议（如 **TCP** 和 **UDP**）的应用层协议�
 #### 来源及延伸阅读：HTTP
 
 * [README](https://www.quora.com/What-is-the-difference-between-HTTP-protocol-and-TCP-protocol)    +
-* [HTTP 是什么？](https://www.nginx.com/resources/glossary/http/)
+* [HTTP 是什么？](https://www.f5.com/glossary/hypertext-transfer-protocol-http)
 * [HTTP 和 TCP 的区别](https://www.quora.com/What-is-the-difference-between-HTTP-protocol-and-TCP-protocol)
 * [PUT 和 PATCH的区别](https://laracasts.com/discuss/channels/general-discussion/whats-the-differences-between-put-and-patch?page=1)
 
