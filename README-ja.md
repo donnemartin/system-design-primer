@@ -641,7 +641,7 @@ CDNを用いてコンテンツを配信することで以下の二つの理由�
 
 ### Layer 4 ロードバランシング
 
-Layer 4 ロードバランサーは [トランスポートレイヤー](#通信) を参照してどのようにリクエストを配分するか判断します。一般的に、トランスポートレイヤーとしては、ソース、送信先IPアドレス、ヘッダーに記述されたポート番号が含まれますが、パケットの中身のコンテンツは含みません。 Layer 4 ロードバランサーはネットワークパケットを上流サーバーへ届け、上流サーバーから配信することでネットワークアドレス変換 [Network Address Translation (NAT)](https://www.nginx.com/resources/glossary/layer-4-load-balancing/) を実現します。
+Layer 4 ロードバランサーは [トランスポートレイヤー](#通信) を参照してどのようにリクエストを配分するか判断します。一般的に、トランスポートレイヤーとしては、ソース、送信先IPアドレス、ヘッダーに記述されたポート番号が含まれますが、パケットの中身のコンテンツは含みません。 Layer 4 ロードバランサーはネットワークパケットを上流サーバーへ届け、上流サーバーから配信することでネットワークアドレス変換 [Network Address Translation (NAT)](https://www.f5.com/glossary/load-balancer) を実現します。
 
 ### Layer 7 ロードバランシング
 
@@ -668,12 +668,12 @@ Layer 7 ロードバランサーは [アプリケーションレイヤー](#通�
 
 ### その他の参考資料、ページ
 
-* [NGINX アーキテクチャ](https://www.nginx.com/blog/inside-nginx-how-we-designed-for-performance-scale/)
+* [NGINX アーキテクチャ](https://blog.nginx.org/blog/inside-nginx-how-we-designed-for-performance-scale)
 * [HAProxy アーキテクチャガイド](http://www.haproxy.org/download/1.2/doc/architecture.txt)
 * [スケーラビリティ](https://web.archive.org/web/20220530193911/https://www.lecloud.net/post/7295452622/scalability-for-dummies-part-1-clones)
 * [Wikipedia](https://en.wikipedia.org/wiki/Load_balancing_(computing))
-* [Layer 4 ロードバランシング](https://www.nginx.com/resources/glossary/layer-4-load-balancing/)
-* [Layer 7 ロードバランシング](https://www.nginx.com/resources/glossary/layer-7-load-balancing/)
+* [Layer 4 ロードバランシング](https://www.f5.com/glossary/load-balancer)
+* [Layer 7 ロードバランシング](https://www.f5.com/glossary/load-balancer)
 * [ELB listener config](http://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-listener-config.html)
 
 ## リバースプロキシ(webサーバー)
@@ -714,8 +714,8 @@ Layer 7 ロードバランサーは [アプリケーションレイヤー](#通�
 
 ### その他の参考資料、ページ
 
-* [リバースプロキシ vs ロードバランサー](https://www.nginx.com/resources/glossary/reverse-proxy-vs-load-balancer/)
-* [NGINX アーキテクチャ](https://www.nginx.com/blog/inside-nginx-how-we-designed-for-performance-scale/)
+* [リバースプロキシ vs ロードバランサー](https://www.f5.com/glossary/reverse-proxy)
+* [NGINX アーキテクチャ](https://blog.nginx.org/blog/inside-nginx-how-we-designed-for-performance-scale)
 * [HAProxy アーキテクチャ ガイド](http://www.haproxy.org/download/1.2/doc/architecture.txt)
 * [Wikipedia](https://en.wikipedia.org/wiki/Reverse_proxy)
 
@@ -1346,7 +1346,7 @@ HTTPは**TCP** や **UDP** などの低級プロトコルに依存している�
 
 #### その他の参考資料、ページ: HTTP
 
-* [HTTPってなに?](https://www.nginx.com/resources/glossary/http/)
+* [HTTPってなに?](https://www.f5.com/glossary/hypertext-transfer-protocol-http)
 * [HTTP と TCPの違い](https://www.quora.com/What-is-the-difference-between-HTTP-protocol-and-TCP-protocol)
 * [PUT と PATCHの違い](https://laracasts.com/discuss/channels/general-discussion/whats-the-differences-between-put-and-patch?page=1)
 
