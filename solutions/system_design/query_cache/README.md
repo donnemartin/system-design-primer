@@ -115,7 +115,7 @@ class QueryApi(object):
         results = self.memory_cache.get(query)
         if results is None:
             results = self.reverse_index_service.process_search(query)
-            self.memory_cache.set(query, results)
+            self.memory_cache.set(results=results, query=query)
         return results
 ```
 
