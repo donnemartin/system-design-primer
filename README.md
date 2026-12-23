@@ -648,7 +648,7 @@ Sites with heavy traffic work well with pull CDNs, as traffic is spread out more
 ### Disadvantage(s): CDN
 
 * CDN costs could be significant depending on traffic, although this should be weighed with additional costs you would incur not using a CDN.
-* Content might be stale if it is updated before the TTL expires it.
+* If you update a file on the origin server, a pull CDN can continue to serve the cached copy until its TTL expires.  For example, if the CDN caches a file for 10 minutes and you update it after 2 minutes, users could see the old version for another 8 minutes unless you invalidate it sooner.
 * CDNs require changing URLs for static content to point to the CDN.
 
 ### Source(s) and further reading
