@@ -34,12 +34,7 @@ class HitCounts(MRJob):
         """
         yield key, sum(values)
 
-    def steps(self):
-        """Run the map and reduce steps."""
-        return [
-            self.mr(mapper=self.mapper,
-                    reducer=self.reducer)
-        ]
+    combiner = reducer
 
 
 if __name__ == '__main__':
