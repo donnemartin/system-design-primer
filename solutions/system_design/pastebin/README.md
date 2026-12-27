@@ -225,7 +225,11 @@ class HitCounts(MRJob):
         (2016-01, url1), 1
         """
         yield key, sum(values)
+
+    combiner = reducer
 ```
+
+For popular pastes, a **combiner** can sum hits for each `(period, url)` locally before the shuffle.  If both hits for `url0` land in the same batch, the combiner emits one record with a count of 2.  The reducer gets the same total whether it sums individual hits or partial counts.  If every key in a batch is unique, combining adds work without reducing the number of records.
 
 ### Use case: Service deletes expired pastes
 
