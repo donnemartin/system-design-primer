@@ -1372,7 +1372,7 @@ If queues start to grow significantly, the queue size can become larger than mem
 <p align="center">
   <img src="images/5KeocQs.jpg">
   <br/>
-  <i><a href=http://www.escotal.com/osilayer.html>Source: OSI 7 layer model</a></i>
+  <i><a href="https://en.wikipedia.org/wiki/OSI_model">Source: OSI 7 layer model</a></i>
 </p>
 
 ### Hypertext transfer protocol (HTTP)
