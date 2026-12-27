@@ -141,7 +141,7 @@ class PersonServer(object):
     def add_person(self, person):
         ...
 
-    def people(self, ids):
+    def get_people(self, ids):
         results = []
         for id in ids:
             if id in self.people:
@@ -170,7 +170,7 @@ class UserGraphService(object):
 
     def person(self, person_id):
         person_server = self.lookup_service.lookup_person_server(person_id)
-        return person_server.people([person_id])
+        return person_server.get_people([person_id])[0]
 
     def shortest_path(self, source_key, dest_key):
         if source_key is None or dest_key is None:
