@@ -8,7 +8,7 @@ generate_from_stdin() {
 
   pandoc --metadata-file=epub-metadata.yaml --metadata=lang:$2 --from=markdown -o $1 <&0
 
-  echo "Done! You can find the '$language' book at ./$outfile"
+  echo "Done! You can find the '$language' book at $PWD/$outfile"
 }
 
 generate_with_solutions () {
@@ -48,6 +48,8 @@ check_dependencies () {
 dependencies=("pandoc")
 
 check_dependencies
+CDPATH= cd -- "$(dirname -- "${BASH_SOURCE[0]}")" || exit 1
+
 generate_with_solutions
 generate README-ja ja
 generate README-zh-Hans zh-Hans
