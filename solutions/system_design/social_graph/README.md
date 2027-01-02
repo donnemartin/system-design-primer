@@ -24,7 +24,7 @@ Without an interviewer to address clarifying questions, we'll define some use ca
 * Traffic is not evenly distributed
     * Some searches are more popular than others, while others are only executed once
 * Graph data won't fit on a single machine
-* Graph edges are unweighted
+* Graph edges are unweighted and undirected (friendships are mutual)
 * 100 million users
 * 50 friends per user average
 * 1 billion friend searches per month
@@ -35,8 +35,10 @@ Exercise the use of more traditional systems - don't use graph-specific solution
 
 **Clarify with your interviewer if you should run back-of-the-envelope usage calculations.**
 
-* 5 billion friend relationships
-    * 100 million users * 50 friends per user average
+* 5 billion entries across all `friend_ids` lists
+    * 100 million users * 50 friends per user on average
+* 2.5 billion distinct friendships (edges)
+    * Each friendship appears in two lists, so divide the 5 billion entries by 2
 * 400 search requests per second
 
 Handy conversion guide:
